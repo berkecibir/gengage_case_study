@@ -145,12 +145,6 @@ def extract_intent(query):
 # App Layout
 st.title("🛍️ Gengage AI Shopping Assistant")
 
-# API Health Indicator
-if client:
-    st.sidebar.success("● AI Engine: Online (gpt-4o-mini)")
-else:
-    st.sidebar.error("● AI Engine: Offline (Keyword Only)")
-
 st.subheader("Hybrid Intent Engine: Keyword + LLM Semantic Fallback")
 
 col1, col2 = st.columns([2, 1])
@@ -161,6 +155,14 @@ with col1:
 with col2:
     st.markdown("<br>", unsafe_allow_html=True)
     use_ai = st.toggle("🤖 AI-Enhanced Search (Semantic Fallback)", value=True, help="Keyword eşleşmesi olmayan ürünler için LLM analizi kullanır.")
+
+# Dynamic Status Indicator (Links to Toggle)
+if client and use_ai:
+    st.sidebar.success("● AI Engine: Online (gpt-4o-mini)")
+elif client and not use_ai:
+    st.sidebar.warning("● AI Engine: Standby (AI Search Off)")
+else:
+    st.sidebar.error("● AI Engine: Offline (Keyword Only)")
 
 # Processing Logic
 if user_query:
