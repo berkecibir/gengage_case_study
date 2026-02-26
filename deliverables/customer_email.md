@@ -7,7 +7,7 @@ AI asistanımıza eklemek istediğiniz "çevre dostu ürünleri filtreleme" öze
 Ancak Gengage olarak vizyonumuz, verinin mükemmel olmasını beklemek değil, mevcut veriden en akıllı niyetleri (intent) çıkarmaktır. 
 
 Cuma günkü yayına yetişebilmeniz için geliştirdiğimiz prototipi aşağıda paylaşıyorum:
-🔗 **Canlı Prototip Linki:** [Vercel/Streamlit Linki Buraya]
+🔗 **Canlı Prototip Linki:** https://gengage-case-study-berke-atahan.streamlit.app/
 
 **Bu Sorunu Nasıl Çözdük?**
 Veritabanınızda değişiklik yapmanıza gerek kalmadan, kullanıcı "çevre dostu" dediğinde:
