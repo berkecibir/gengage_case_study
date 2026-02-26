@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Nordic Dream Sofa",
+    "price": 12500,
+    "description": "Modern minimalist tasarım. Bu koltukta kullanılan kumaş tamamen geri dönüştürülmüş plastik şişelerden elde edilen ipliklerle dokunmuştur. İskeleti ise sürdürülebilir orman yönetimi sertifikalı meşe ağacıdır."
+  },
+  {
+    "id": 2,
+    "name": "Industrial Iron Table",
+    "price": 8400,
+    "description": "Ham demir ve fırınlanmış çam ağacı. Dayanıklı, sert yüzey. Fabrika tipi mekanlar için ideal, ağır ve maskülen bir tasarım."
+  },
+  {
+    "id": 3,
+    "name": "Bamboo Zen Bed",
+    "price": 15000,
+    "description": "Hızlı büyüyen ve karbon ayak izi düşük olan bambu liflerinden üretilmiştir. Doğal boyalarla renklendirilmiş, kimyasal içermeyen yapısıyla sağlıklı bir uyku sunar."
+  },
+  {
+    "id": 4,
+    "name": "Luxury Velvet Armchair",
+    "price": 5200,
+    "description": "Yumuşak kadife doku, altın varaklı ayaklar. Salonunuza zenginlik katar. Kuru temizleme önerilir."
+  },
+  {
+    "id": 5,
+    "name": "Ocean Breeze Shelf",
+    "price": 3100,
+    "description": "Okyanustan toplanan atık ağaç parçalarının (driftwood) el işçiliği ile birleştirilmesiyle oluşmuştur. Her parça eşsizdir ve çevreye duyarlı bir seçimdir."
+  },
+  {
+    "id": 6,
+    "name": "Eco-Logic Desk",
+    "price": 4500,
+    "description": "Sürdürülebilir ormanlardan gelen masif meşe ağacı kullanılarak üretilmiştir. Su bazlı, zehirli madde içermeyen cilası ile hem eviniz hem de doğa için güvenlidir."
+  },
+  {
+    "id": 7,
+    "name": "Urban Metal Chair",
+    "price": 1200,
+    "description": "Dayanıklı paslanmaz çelik tasarım. İstiflenebilir ve kolay temizlenebilir. Modern kafe ve ofisler için uygundur."
+  },
+  {
+    "id": 8,
+    "name": "Recycled Plastic Bench",
+    "price": 2800,
+    "description": "Dış mekan kullanımına uygun, %100 geri dönüştürülmüş deniz plastiğinden üretilmiştir. UV ışınlarına karşı dayanıklıdır ve asla çürümez."
+  },
+  {
+    "id": 9,
+    "name": "Marble Elegance Coffee Table",
+    "price": 9800,
+    "description": "Gerçek Carrara mermeri ve pirinç detaylar. Klasik ve şık bir görünüm. Ağır ve sağlam yapısıyla uzun ömürlü kullanım sunar."
+  },
+  {
+    "id": 10,
+    "name": "Organic Cotton Ottoman",
+    "price": 2200,
+    "description": "Sertifikalı organik pamuk kumaş ve doğal yün dolgu. Sentetik hiçbir malzeme içermez. Hassas ciltler ve alerjisi olanlar için ideal bir seçimdir."
+  }
+]
